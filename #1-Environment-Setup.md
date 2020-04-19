@@ -159,3 +159,48 @@ section h1 {
   padding: 0.75rem 1.5rem;
 }
 ```
+
+### 8. Setup Eslint
+
+```
+$ npm install eslint eslint-config-airbnb --save
+
++ eslint-config-airbnb@18.1.0
++ eslint@6.8.0
+added 2 packages from 3 contributors, removed 7 packages, updated 7 packages and audited 1025670 packages in 17.173s
+
+57 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
+
+```
+$ eslint --init
+? How would you like to use ESLint? To check syntax, find problems, and enforce code style
+? What type of modules does your project use? JavaScript modules (import/export)
+? Which framework does your project use? React
+? Does your project use TypeScript? No
+? Where does your code run? Browser
+? How would you like to define a style for your project? Use a popular style guide
+? Which style guide do you want to follow? Airbnb: https://github.com/airbnb/javascript
+? What format do you want your config file to be in? JSON
+Checking peerDependencies of eslint-config-airbnb@latest
+Local ESLint installation not found.
+The config that you've selected requires the following dependencies:
++ eslint-plugin-react@7.19.0
++ eslint-plugin-jsx-a11y@6.2.3
++ eslint-plugin-react-hooks@2.5.1
++ eslint-plugin-import@2.20.2
++ eslint@6.8.0
++ eslint-config-airbnb@18.1.0
+added 3 packages from 1 contributor, removed 7 packages, updated 6 packages and audited 1030666 packages in 15.468s
+
+52 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Successfully created .eslintrc.json file in /mnt/d/Google_Drive/Microverse/6.React/redux-blog
+ESLint was installed locally. We recommend using this local copy instead of your globally-installed copy.
+```
