@@ -33,3 +33,15 @@ render(
   document.getElementById('root')
 )
 ```
+
+### 2. Put a component in App.js. 
+
+```
+import React from 'react'
+
+const App = () => {
+  return <div>Hello, Redux</div>
+}
+
+export default App
+```
